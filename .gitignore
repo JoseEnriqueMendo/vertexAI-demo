@@ -1,0 +1,97 @@
+key_bank.json
+.env
+
+nota.txt
+.modelos.png
+
+
+# ───── Python cache ─────
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ───── Entornos virtuales ─────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.Python
+
+# ───── Archivos temporales y logs ─────
+*.log
+*.pot
+*.mo
+*.pyc
+*.pyo
+*.pyd
+*.tmp
+*.bak
+*.swp
+
+# ───── Build / distribución ─────
+build/
+dist/
+*.egg-info/
+.eggs/
+develop-eggs/
+downloads/
+sdist/
+lib/
+lib64/
+parts/
+var/
+*.egg
+.installed.cfg
+
+# ───── Herramientas de test y coverage ─────
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.tox/
+.nox/
+.pytest_cache/
+
+# ───── Notebooks ─────
+.ipynb_checkpoints
+
+# ───── IDEs ─────
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
+
+# ───── Documentación ─────
+docs/_build/
+
+# ───── Configuración local de frameworks ─────
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# ───── Cython y PyInstaller ─────
+*.spec
+*.manifest
+cython_debug/
+
+# ───── Otros linters y herramientas de tipos ─────
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+
+# Ignorar solo imágenes en la raíz
+/*.png
+/*.jpg
+/*.jpeg
+/*.gif
+/*.bmp
+/*.svg
